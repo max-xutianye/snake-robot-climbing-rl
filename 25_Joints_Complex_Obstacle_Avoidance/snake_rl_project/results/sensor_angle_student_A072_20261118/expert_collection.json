@@ -1,0 +1,259 @@
+{
+  "teacher": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+  "teacher_steps": 301056,
+  "student": null,
+  "sample_hz": 20,
+  "clock_channels": [
+    "phase_sin",
+    "phase_cos",
+    "warmup_fraction"
+  ],
+  "episodes": [
+    {
+      "layout": "dense_861001",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861002",
+      "steps": 1171,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861005",
+      "steps": 1090,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861006",
+      "steps": 966,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861009",
+      "steps": 1051,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861010",
+      "steps": 1121,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861013",
+      "steps": 943,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861014",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861017",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861018",
+      "steps": 1039,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861021",
+      "steps": 955,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861022",
+      "steps": 1342,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861025",
+      "steps": 965,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861026",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861029",
+      "steps": 1595,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_861030",
+      "steps": 954,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_862001",
+      "steps": 965,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_862004",
+      "steps": 971,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "dense_862007",
+      "steps": 965,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861000",
+      "steps": 539,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861004",
+      "steps": 603,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861008",
+      "steps": 560,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861012",
+      "steps": 524,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861016",
+      "steps": 501,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861020",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861024",
+      "steps": 623,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_861028",
+      "steps": 462,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_862000",
+      "steps": 466,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_862003",
+      "steps": 635,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "single_862006",
+      "steps": 521,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861003",
+      "steps": 1972,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861007",
+      "steps": 2084,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861011",
+      "steps": 2088,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861015",
+      "steps": 1702,
+      "outcome": "failure",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861019",
+      "steps": 1936,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861023",
+      "steps": 3734,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861027",
+      "steps": 2212,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_861031",
+      "steps": 2470,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_862002",
+      "steps": 6000,
+      "outcome": "timeout",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_862005",
+      "steps": 2097,
+      "outcome": "success",
+      "student_steps": 0
+    },
+    {
+      "layout": "sparse_862008",
+      "steps": 2343,
+      "outcome": "success",
+      "student_steps": 0
+    }
+  ]
+}

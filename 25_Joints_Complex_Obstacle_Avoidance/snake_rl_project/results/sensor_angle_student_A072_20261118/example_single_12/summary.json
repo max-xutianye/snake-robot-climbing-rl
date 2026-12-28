@@ -1,0 +1,16 @@
+{
+  "layout": "single_12",
+  "seed": 2026111851,
+  "teacher_steps": 301056,
+  "teacher_dir": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+  "outcome": "success",
+  "control_steps": 574,
+  "sim_duration_s": 28.700000000000003,
+  "control_interval_s": 0.05,
+  "initial_state_sha256": "14180cba9554afd6f4c13b7579bd9e60aeda1188be14c521fa47e627db718ec0",
+  "original_steps": 574,
+  "original_outcome": "success",
+  "terminal_height_gain_m": 0.6512367535446564,
+  "terminal_lowest_surface_m": 0.5886142502760708,
+  "matches_original_terminal_state_metrics": true
+}

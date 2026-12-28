@@ -1,0 +1,3 @@
+# Applied over the radial_v3_fixed_gait trainer's success-curriculum defaults.
+environment:
+  fixed_gait_A: 0.72

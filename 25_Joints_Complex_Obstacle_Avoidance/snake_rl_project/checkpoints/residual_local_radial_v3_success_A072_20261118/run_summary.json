@@ -1,0 +1,32 @@
+{
+  "timesteps": 1100032,
+  "new_timesteps": 1100032,
+  "policy_updates": 4297,
+  "seconds": 6590.952783887002,
+  "interrupted": false,
+  "finite_parameters": true,
+  "mean_action_head_weight_abs": 0.0055118524469435215,
+  "training_state": {
+    "best_score": [
+      0.8,
+      0.6666666666666666,
+      -0.0,
+      0.717190348911837,
+      -0.053554975645294836,
+      -10.040000000000058,
+      -0.13540045881661072,
+      -0.6081046281105722
+    ],
+    "best_success_guard": {
+      "smooth": 1.0,
+      "single": 1.0
+    },
+    "best_checkpoint": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+    "curriculum_stage": 10,
+    "promotion_streak": 0,
+    "last_promotion_step": 652288,
+    "last_promotion_evaluation_step": 652288,
+    "curriculum_start_timesteps": 0
+  },
+  "note": "Best selection uses held-out task success, not shaped return. Short-horizon smoke validation establishes execution only; use full paired evaluation for competence."
+}

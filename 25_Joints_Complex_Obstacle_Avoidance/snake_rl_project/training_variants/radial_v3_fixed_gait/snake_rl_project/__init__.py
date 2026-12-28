@@ -1,0 +1,1 @@
+"""Snake climbing environment (Gymnasium)."""

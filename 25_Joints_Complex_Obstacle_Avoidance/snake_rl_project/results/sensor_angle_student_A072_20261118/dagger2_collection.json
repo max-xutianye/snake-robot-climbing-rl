@@ -1,0 +1,121 @@
+{
+  "teacher": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+  "teacher_steps": 301056,
+  "student": "../../results/sensor_angle_student_A072_20261118/dagger.pt",
+  "sample_hz": 20,
+  "clock_channels": [
+    "phase_sin",
+    "phase_cos",
+    "warmup_fraction"
+  ],
+  "episodes": [
+    {
+      "layout": "dense_864001",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 1440
+    },
+    {
+      "layout": "dense_864004",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 1380
+    },
+    {
+      "layout": "dense_864007",
+      "steps": 1332,
+      "outcome": "success",
+      "student_steps": 1062
+    },
+    {
+      "layout": "dense_864010",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 1560
+    },
+    {
+      "layout": "dense_864013",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 1470
+    },
+    {
+      "layout": "dense_864016",
+      "steps": 1800,
+      "outcome": "timeout",
+      "student_steps": 1350
+    },
+    {
+      "layout": "single_864000",
+      "steps": 612,
+      "outcome": "success",
+      "student_steps": 462
+    },
+    {
+      "layout": "single_864003",
+      "steps": 629,
+      "outcome": "success",
+      "student_steps": 510
+    },
+    {
+      "layout": "single_864006",
+      "steps": 805,
+      "outcome": "success",
+      "student_steps": 445
+    },
+    {
+      "layout": "single_864009",
+      "steps": 1290,
+      "outcome": "success",
+      "student_steps": 870
+    },
+    {
+      "layout": "single_864012",
+      "steps": 709,
+      "outcome": "success",
+      "student_steps": 570
+    },
+    {
+      "layout": "single_864015",
+      "steps": 639,
+      "outcome": "success",
+      "student_steps": 429
+    },
+    {
+      "layout": "sparse_864002",
+      "steps": 2923,
+      "outcome": "success",
+      "student_steps": 2143
+    },
+    {
+      "layout": "sparse_864005",
+      "steps": 5372,
+      "outcome": "success",
+      "student_steps": 3932
+    },
+    {
+      "layout": "sparse_864008",
+      "steps": 4109,
+      "outcome": "success",
+      "student_steps": 3119
+    },
+    {
+      "layout": "sparse_864011",
+      "steps": 3316,
+      "outcome": "success",
+      "student_steps": 2356
+    },
+    {
+      "layout": "sparse_864014",
+      "steps": 5235,
+      "outcome": "success",
+      "student_steps": 3855
+    },
+    {
+      "layout": "sparse_864017",
+      "steps": 2810,
+      "outcome": "success",
+      "student_steps": 2000
+    }
+  ]
+}

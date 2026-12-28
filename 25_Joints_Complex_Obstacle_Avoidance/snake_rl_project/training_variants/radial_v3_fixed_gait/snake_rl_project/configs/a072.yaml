@@ -1,0 +1,85 @@
+# The rolling gait stays fixed. A2C predicts one residual per joint.
+profile: local_residual_v2
+environment:
+  fixed_gait_A: 0.72
+  control_interval: 0.05
+  max_episode_steps: 1800
+  target_height_gain: 0.65
+  fall_margin: 0.10
+  friction: 0.5
+  residual_scale_rad: 0.35
+obstacles:
+  height_body_diameters: 1.0
+  width_body_diameters: 2.0
+  vertical_width_body_diameters: 2.0
+  count: 3
+  first_height_m: 0.35
+  spacing_m: 0.22
+  azimuth_deg: 0.0
+  azimuth_step_deg: 120.0
+  randomize_layout: true
+  height_jitter_m: 0.035
+  spacing_jitter_m: 0.04
+  traversal_clearance_m: 0.015
+curriculum:
+  enabled: true
+  mode: success
+  smooth_episode_fraction: 0.2
+  stages:
+    - {height_body_diameters: 0.0, count: 3}
+    - {height_body_diameters: 0.1, count: 3}
+    - {height_body_diameters: 0.2, count: 3}
+    - {height_body_diameters: 0.3, count: 3}
+    - {height_body_diameters: 0.4, count: 3}
+    - {height_body_diameters: 0.5, count: 3}
+    - {height_body_diameters: 0.6, count: 3}
+    - {height_body_diameters: 0.7, count: 3}
+    - {height_body_diameters: 0.8, count: 3}
+    - {height_body_diameters: 0.9, count: 3}
+    - {height_body_diameters: 1.0, count: 3}
+local_adaptation:
+  history_frames: 6
+  contact_memory_s: 0.35
+  neighborhood_sigma_links: 2.0
+  locality_penalty: 0.003
+  activity_threshold: 0.1
+  stall_velocity_mps: 0.002
+  recovery_contact_free_s: 1.0
+reward:
+  progress: 20.0
+  success: 10.0
+  failure: 10.0
+  slip: 5.0
+  slip_threshold_mps: 0.02
+  action_change: 0.008
+  residual: 0.004
+  effort: 0.0005
+  time: 0.0002
+  saturation: 0.01
+  gait_deviation: 0.0
+training:
+  seed: 42
+  device: cpu
+  threads: 1
+  total_timesteps: 1100000
+  n_envs: 4
+  vectorization: subprocess
+  hidden_layers: [256, 256]
+  learning_rate: 0.0001
+  n_steps: 64
+  gamma: 0.995
+  gae_lambda: 0.95
+  ent_coef: 0.0
+  initial_log_std: -2.5
+  checkpoint_freq: 50000
+  normalize_advantage: true
+  max_grad_norm: 0.5
+validation:
+  enabled: true
+  eval_freq: 50000
+  max_episode_steps: 1800
+  seeds: [410000, 410001, 410002]
+  promotion_metric: success_rate
+  promotion_success_rate: 0.8
+  promotion_patience: 1
+  promotion_seeds: [420000, 420001, 420002, 420003, 420004, 420005, 420006, 420007, 420008, 420009]

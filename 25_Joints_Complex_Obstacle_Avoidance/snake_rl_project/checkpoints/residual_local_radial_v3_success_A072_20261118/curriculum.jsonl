@@ -1,0 +1,11 @@
+{"num_timesteps": 0, "curriculum_start_timesteps": 0, "stage": 0, "height_body_diameters": 0.0, "reason": "initial", "mode": "success", "enabled": true}
+{"num_timesteps": 0, "curriculum_start_timesteps": 0, "stage": 1, "height_body_diameters": 0.1, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 50176, "curriculum_start_timesteps": 0, "stage": 2, "height_body_diameters": 0.2, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 100352, "curriculum_start_timesteps": 0, "stage": 3, "height_body_diameters": 0.3, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 150528, "curriculum_start_timesteps": 0, "stage": 4, "height_body_diameters": 0.4, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 200704, "curriculum_start_timesteps": 0, "stage": 5, "height_body_diameters": 0.5, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 250880, "curriculum_start_timesteps": 0, "stage": 6, "height_body_diameters": 0.6, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 301056, "curriculum_start_timesteps": 0, "stage": 7, "height_body_diameters": 0.7, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 351232, "curriculum_start_timesteps": 0, "stage": 8, "height_body_diameters": 0.8, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 401408, "curriculum_start_timesteps": 0, "stage": 9, "height_body_diameters": 0.9, "reason": "success", "mode": "success", "enabled": true}
+{"num_timesteps": 652288, "curriculum_start_timesteps": 0, "stage": 10, "height_body_diameters": 1.0, "reason": "success", "mode": "success", "enabled": true}

@@ -1,0 +1,65 @@
+{
+  "development20": {
+    "scenario": {
+      "id": "tacm_dev0_h20",
+      "parent_id": "tacm_dev0",
+      "group": "tacm_dev0",
+      "shape": "rounded",
+      "height": 20,
+      "width": 55,
+      "axial": 75,
+      "chamfer": 0,
+      "phase": -0.357,
+      "angle": -10.7,
+      "z": 0.7513,
+      "seed": 116101,
+      "jitter": 0.0,
+      "condition": 0,
+      "split": "development",
+      "friction": 0.8
+    },
+    "purpose": "Development example, not an independent test"
+  },
+  "video20": {
+    "scenario": {
+      "angle": -0.08695812105111855,
+      "axial": 75,
+      "chamfer": 0,
+      "condition": 0,
+      "friction": 0.8,
+      "group": "tacm_final02",
+      "height": 20,
+      "id": "tacm_final02_h20",
+      "jitter": 0.0,
+      "parent_id": "tacm_final02",
+      "phase": -0.31421694539609885,
+      "seed": 116992,
+      "shape": "rounded",
+      "split": "independent_final",
+      "width": 55,
+      "z": 0.7419502204146142
+    },
+    "purpose": "Replay of already-consumed frozen video evidence; NOT a new independent test"
+  },
+  "video80": {
+    "scenario": {
+      "angle": -23.249846819933772,
+      "axial": 75,
+      "chamfer": 0,
+      "condition": 0,
+      "friction": 0.8,
+      "group": "tacm_final00",
+      "height": 80,
+      "id": "tacm_final00_h80",
+      "jitter": 0.0,
+      "parent_id": "tacm_final00",
+      "phase": -0.32161930541524647,
+      "seed": 116990,
+      "shape": "rounded",
+      "split": "independent_final",
+      "width": 55,
+      "z": 0.7553612077831556
+    },
+    "purpose": "Replay of already-consumed frozen video evidence; NOT a new independent test"
+  }
+}

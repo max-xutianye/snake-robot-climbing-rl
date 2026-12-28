@@ -1,0 +1,256 @@
+{
+  "profile": "local_residual_v2",
+  "algorithm": "SB3 A2C bounded local joint residual",
+  "config": {
+    "environment": {
+      "control_interval": 0.05,
+      "max_episode_steps": 1800,
+      "target_height_gain": 0.65,
+      "fall_margin": 0.1,
+      "friction": 0.5,
+      "residual_scale_rad": 0.35,
+      "fixed_gait_A": 0.72
+    },
+    "obstacles": {
+      "height_body_diameters": 1.0,
+      "width_body_diameters": 2.0,
+      "vertical_width_body_diameters": 2.0,
+      "count": 3,
+      "first_height_m": 0.35,
+      "spacing_m": 0.22,
+      "azimuth_deg": 0.0,
+      "azimuth_step_deg": 120.0,
+      "randomize_layout": true,
+      "height_jitter_m": 0.035,
+      "spacing_jitter_m": 0.04,
+      "traversal_clearance_m": 0.015
+    },
+    "curriculum": {
+      "enabled": true,
+      "smooth_episode_fraction": 0.2,
+      "initial_height_body_diameters": 0.2,
+      "height_ramp_timesteps": 300000,
+      "multiple_after_timesteps": 500000,
+      "mode": "success",
+      "stage_timesteps": 100000,
+      "stages": [
+        {
+          "height_body_diameters": 0.0,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.1,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.2,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.3,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.4,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.5,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.6,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.7,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.8,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 0.9,
+          "count": 3
+        },
+        {
+          "height_body_diameters": 1.0,
+          "count": 3
+        }
+      ]
+    },
+    "reward": {
+      "progress": 20.0,
+      "success": 10.0,
+      "failure": 10.0,
+      "slip": 5.0,
+      "slip_threshold_mps": 0.02,
+      "action_change": 0.008,
+      "residual": 0.004,
+      "effort": 0.0005,
+      "time": 0.0002,
+      "gait_deviation": 0.0,
+      "saturation": 0.01
+    },
+    "training": {
+      "seed": 42,
+      "device": "cpu",
+      "threads": 1,
+      "total_timesteps": 1100000,
+      "n_envs": 4,
+      "vectorization": "subprocess",
+      "hidden_layers": [
+        256,
+        256
+      ],
+      "learning_rate": 0.0001,
+      "n_steps": 64,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.0,
+      "initial_log_std": -2.5,
+      "checkpoint_freq": 50000,
+      "normalize_advantage": true,
+      "max_grad_norm": 0.5
+    },
+    "profile": "local_residual_v2",
+    "local_adaptation": {
+      "history_frames": 6,
+      "contact_memory_s": 0.35,
+      "neighborhood_sigma_links": 2.0,
+      "locality_penalty": 0.003,
+      "activity_threshold": 0.1,
+      "stall_velocity_mps": 0.002,
+      "recovery_contact_free_s": 1.0
+    },
+    "validation": {
+      "enabled": true,
+      "eval_freq": 50000,
+      "seeds": [
+        410000,
+        410001,
+        410002
+      ],
+      "max_episode_steps": 1800,
+      "promotion_success_rate": 0.8,
+      "promotion_metric": "success_rate",
+      "promotion_success_count": 8,
+      "promotion_seeds": [
+        420000,
+        420001,
+        420002,
+        420003,
+        420004,
+        420005,
+        420006,
+        420007,
+        420008,
+        420009
+      ],
+      "promotion_patience": 1,
+      "minimum_stage_timesteps": 0,
+      "maximum_saturation_fraction": 0.25
+    }
+  },
+  "action_spec": {
+    "type": "Box",
+    "shape": [
+      25
+    ],
+    "low": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "high": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "observation_groups": {
+    "joint_position_rad": 25,
+    "joint_velocity_rad_s": 25,
+    "joint_effort_Nm": 25,
+    "previous_action": 25,
+    "gait_sin_cos_warmup": 3,
+    "body_motion": 13,
+    "body_contact_flags": 26,
+    "obstacle_geometry": 30,
+    "local_contact_velocity_action_history": 618,
+    "bump_contact_memory": 26,
+    "joint_locality": 25,
+    "nearest_obstacle_link_geometry": 104
+  },
+  "body_diameter_m": 0.06,
+  "resumed_from": null,
+  "validation_reset_reason": null,
+  "training_state": {
+    "best_score": [
+      0.8,
+      0.6666666666666666,
+      -0.0,
+      0.717190348911837,
+      -0.053554975645294836,
+      -10.040000000000058,
+      -0.13540045881661072,
+      -0.6081046281105722
+    ],
+    "best_success_guard": {
+      "smooth": 1.0,
+      "single": 1.0
+    },
+    "best_checkpoint": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+    "curriculum_stage": 7,
+    "promotion_streak": 0,
+    "last_promotion_step": 301056,
+    "last_promotion_evaluation_step": 301056,
+    "curriculum_start_timesteps": 0
+  },
+  "num_timesteps": 301056
+}

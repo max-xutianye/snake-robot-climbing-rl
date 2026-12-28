@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="snake_24_rolling_helix">
+    <compiler angle="radian" meshdir="meshes" autolimits="true" />
+    <option timestep=".001" gravity="0 0 -9.81" integrator="implicitfast" />
+    <visual>
+        <global offwidth="1920" offheight="1080" />
+    </visual>
+    <default>
+        <joint type="hinge" limited="true" range="-1.04719755 1.04719755" damping=".7" frictionloss=".05" armature=".001" />
+        <geom friction=".5 .005 .0001" condim="3" solimp=".9 .95 .001" solref=".005 1" />
+    </default>
+    <asset>
+        <mesh name="module_mesh" file="part1.STL" scale=".001 .001 .001" />
+        <mesh name="head_mesh" file="FinalHead.STL" scale=".001 .001 .001" />
+        <mesh name="end_mesh" file="FinalEnd.STL" scale=".001 .001 .001" />
+        <texture name="grid" type="2d" builtin="checker" width="500" height="500" rgb1=".1 .2 .3" rgb2=".2 .3 .4" />
+        <material name="grid" texture="grid" texrepeat="2 2" texuniform="true" reflectance=".2" />
+    </asset>
+    <worldbody>
+        <geom name="floor" type="plane" size="0 0 .05" material="grid" />
+        <light name="top" pos="0 0 50" mode="fixed" />
+        <body name="head" pos="0 0 .035">
+            <freejoint name="base_free_joint" />
+            <geom name="head_visual" type="mesh" mesh="head_mesh" pos="-0.06 0.03 -0.03" quat="0.707106781 0 0 -0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".85 .55 .2 1" />
+            <inertial pos="-0.015 0 0" mass="0.25" diaginertia="0.00015 0.00024375 0.00024375" />
+            <geom name="head_collision" type="capsule" fromto="-0.03 0 0 -0.005 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+            <site name="head_tip" pos="-.06 0 0" size=".003" rgba="1 0 0 1" />
+            <body name="module_1" pos="0.015 0 0">
+                <joint name="joint_1" pos="-0.0075 0 0" axis="0 0 1" />
+                <geom name="module_1_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 -0.03" quat="0.5 0.5 0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                <geom name="module_1_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                <site name="pivot_1" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                <body name="module_2" pos="0.065 0 0">
+                    <joint name="joint_2" pos="-0.0075 0 0" axis="0 1 0" />
+                    <geom name="module_2_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 -0.03" quat="2.16489014e-17 0.707106781 2.16489014e-17 0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                    <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                    <geom name="module_2_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                    <site name="pivot_2" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                    <body name="module_3" pos="0.065 0 0">
+                        <joint name="joint_3" pos="-0.0075 0 0" axis="0 0 1" />
+                        <geom name="module_3_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 0.03" quat="-0.5 0.5 -0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                        <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                        <geom name="module_3_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                        <site name="pivot_3" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                        <body name="module_4" pos="0.065 0 0">
+                            <joint name="joint_4" pos="-0.0075 0 0" axis="0 1 0" />
+                            <geom name="module_4_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 0.03" quat="0.707106781 -6.49467042e-17 0.707106781 -6.49467042e-17" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                            <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                            <geom name="module_4_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                            <site name="pivot_4" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                            <body name="module_5" pos="0.065 0 0">
+                                <joint name="joint_5" pos="-0.0075 0 0" axis="0 0 1" />
+                                <geom name="module_5_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 -0.03" quat="0.5 0.5 0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                <geom name="module_5_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                <site name="pivot_5" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                <body name="module_6" pos="0.065 0 0">
+                                    <joint name="joint_6" pos="-0.0075 0 0" axis="0 1 0" />
+                                    <geom name="module_6_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 -0.03" quat="1.08244507e-16 0.707106781 1.08244507e-16 0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                    <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                    <geom name="module_6_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                    <site name="pivot_6" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                    <body name="module_7" pos="0.065 0 0">
+                                        <joint name="joint_7" pos="-0.0075 0 0" axis="0 0 1" />
+                                        <geom name="module_7_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 0.03" quat="-0.5 0.5 -0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                        <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                        <geom name="module_7_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                        <site name="pivot_7" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                        <body name="module_8" pos="0.065 0 0">
+                                            <joint name="joint_8" pos="-0.0075 0 0" axis="0 1 0" />
+                                            <geom name="module_8_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 0.03" quat="0.707106781 -1.5154231e-16 0.707106781 -1.5154231e-16" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                            <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                            <geom name="module_8_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                            <site name="pivot_8" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                            <body name="module_9" pos="0.065 0 0">
+                                                <joint name="joint_9" pos="-0.0075 0 0" axis="0 0 1" />
+                                                <geom name="module_9_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 -0.03" quat="0.5 0.5 0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                <geom name="module_9_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                <site name="pivot_9" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                <body name="module_10" pos="0.065 0 0">
+                                                    <joint name="joint_10" pos="-0.0075 0 0" axis="0 1 0" />
+                                                    <geom name="module_10_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 -0.03" quat="1.94840113e-16 0.707106781 1.94840113e-16 0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                    <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                    <geom name="module_10_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                    <site name="pivot_10" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                    <body name="module_11" pos="0.065 0 0">
+                                                        <joint name="joint_11" pos="-0.0075 0 0" axis="0 0 1" />
+                                                        <geom name="module_11_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 0.03" quat="-0.5 0.5 -0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                        <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                        <geom name="module_11_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                        <site name="pivot_11" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                        <body name="module_12" pos="0.065 0 0">
+                                                            <joint name="joint_12" pos="-0.0075 0 0" axis="0 1 0" />
+                                                            <geom name="module_12_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 0.03" quat="0.707106781 -8.66174899e-16 0.707106781 -8.66174899e-16" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                            <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                            <geom name="module_12_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                            <site name="pivot_12" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                            <body name="module_13" pos="0.065 0 0">
+                                                                <joint name="joint_13" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                <geom name="module_13_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 -0.03" quat="0.5 0.5 0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                <geom name="module_13_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                <site name="pivot_13" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                <body name="module_14" pos="0.065 0 0">
+                                                                    <joint name="joint_14" pos="-0.0075 0 0" axis="0 1 0" />
+                                                                    <geom name="module_14_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 -0.03" quat="-3.46601265e-16 0.707106781 -3.46601265e-16 0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                    <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                    <geom name="module_14_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                    <site name="pivot_14" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                    <body name="module_15" pos="0.065 0 0">
+                                                                        <joint name="joint_15" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                        <geom name="module_15_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 0.03" quat="-0.5 0.5 -0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                        <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                        <geom name="module_15_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                        <site name="pivot_15" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                        <body name="module_16" pos="0.065 0 0">
+                                                                            <joint name="joint_16" pos="-0.0075 0 0" axis="0 1 0" />
+                                                                            <geom name="module_16_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 0.03" quat="0.707106781 -9.52770505e-16 0.707106781 -9.52770505e-16" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                            <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                            <geom name="module_16_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                            <site name="pivot_16" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                            <body name="module_17" pos="0.065 0 0">
+                                                                                <joint name="joint_17" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                                <geom name="module_17_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 -0.03" quat="0.5 0.5 0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                <geom name="module_17_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                <site name="pivot_17" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                <body name="module_18" pos="0.065 0 0">
+                                                                                    <joint name="joint_18" pos="-0.0075 0 0" axis="0 1 0" />
+                                                                                    <geom name="module_18_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 -0.03" quat="-2.6000566e-16 0.707106781 -2.6000566e-16 0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                    <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                    <geom name="module_18_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                    <site name="pivot_18" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                    <body name="module_19" pos="0.065 0 0">
+                                                                                        <joint name="joint_19" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                                        <geom name="module_19_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 0.03" quat="-0.5 0.5 -0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                        <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                        <geom name="module_19_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                        <site name="pivot_19" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                        <body name="module_20" pos="0.065 0 0">
+                                                                                            <joint name="joint_20" pos="-0.0075 0 0" axis="0 1 0" />
+                                                                                            <geom name="module_20_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 0.03" quat="0.707106781 -1.03936611e-15 0.707106781 -1.03936611e-15" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                            <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                            <geom name="module_20_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                            <site name="pivot_20" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                            <body name="module_21" pos="0.065 0 0">
+                                                                                                <joint name="joint_21" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                                                <geom name="module_21_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 -0.03" quat="0.5 0.5 0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                                <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                                <geom name="module_21_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                                <site name="pivot_21" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                                <body name="module_22" pos="0.065 0 0">
+                                                                                                    <joint name="joint_22" pos="-0.0075 0 0" axis="0 1 0" />
+                                                                                                    <geom name="module_22_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 -0.03" quat="-1.73410054e-16 0.707106781 -1.73410054e-16 0.707106781" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                                    <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                                    <geom name="module_22_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                                    <site name="pivot_22" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                                    <body name="module_23" pos="0.065 0 0">
+                                                                                                        <joint name="joint_23" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                                                        <geom name="module_23_visual" type="mesh" mesh="module_mesh" pos="-0.03 0.03 0.03" quat="-0.5 0.5 -0.5 0.5" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                                        <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                                        <geom name="module_23_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                                        <site name="pivot_23" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                                        <body name="module_24" pos="0.065 0 0">
+                                                                                                            <joint name="joint_24" pos="-0.0075 0 0" axis="0 1 0" />
+                                                                                                            <geom name="module_24_visual" type="mesh" mesh="module_mesh" pos="-0.03 -0.03 0.03" quat="0.707106781 -1.12596172e-15 0.707106781 -1.12596172e-15" contype="0" conaffinity="0" group="2" mass="0" rgba=".25 .52 .78 1" />
+                                                                                                            <inertial pos="0.025 0 0" mass="0.2" diaginertia="0.00012 0.000261666667 0.000261666667" />
+                                                                                                            <geom name="module_24_collision" type="capsule" fromto="0.005 0 0 0.045 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                                            <site name="pivot_24" pos="-0.0075 0 0" size=".002" rgba="1 0 0 1" group="4" />
+                                                                                                            <body name="end" pos="0.065 0 0">
+                                                                                                                <joint name="joint_25" pos="-0.0075 0 0" axis="0 0 1" />
+                                                                                                                <geom name="end_visual" type="mesh" mesh="end_mesh" pos="0.065 0.03 0.03" quat="0 -0.707106781 0.707106781 0" contype="0" conaffinity="0" group="2" mass="0" rgba=".85 .55 .2 1" />
+                                                                                                                <inertial pos="0.0175 0 0" mass="0.2" diaginertia="0.00012 0.000210416667 0.000210416667" />
+                                                                                                                <geom name="end_collision" type="capsule" fromto="0.005 0 0 0.035 0 0" size=".03" group="3" rgba=".4 .8 .4 .15" mass="0" />
+                                                                                                                <site name="tail_tip" pos=".065 0 0" size=".003" rgba="0 1 0 1" />
+                                                                                                            </body>
+                                                                                                        </body>
+                                                                                                    </body>
+                                                                                                </body>
+                                                                                            </body>
+                                                                                        </body>
+                                                                                    </body>
+                                                                                </body>
+                                                                            </body>
+                                                                        </body>
+                                                                    </body>
+                                                                </body>
+                                                            </body>
+                                                        </body>
+                                                    </body>
+                                                </body>
+                                            </body>
+                                        </body>
+                                    </body>
+                                </body>
+                            </body>
+                        </body>
+                    </body>
+                </body>
+            </body>
+        </body>
+        <geom name="cylinder_band_1" type="cylinder" pos="-0.00224426923141 -0.00371243706277 0.49999999999999994" size="0.15 0.49999999999999994" rgba="0.15 0.4 0.85 1" friction="0.3 0.005 0.0001" condim="3" priority="1" group="0" />
+        <geom name="cylinder_band_2" type="cylinder" pos="-0.00224426923141 -0.00371243706277 1.4999999999999998" size="0.15 0.49999999999999994" rgba="0.95 0.7 0.12 1" friction="0.5 0.005 0.0001" condim="3" priority="1" group="0" />
+        <geom name="cylinder_band_3" type="cylinder" pos="-0.00224426923141 -0.00371243706277 2.5" size="0.15 0.5000000000000001" rgba="0.85 0.18 0.15 1" friction="0.8 0.005 0.0001" condim="3" priority="1" group="0" />
+    </worldbody>
+    <contact>
+        <exclude body1="head" body2="module_1" />
+        <exclude body1="module_1" body2="module_2" />
+        <exclude body1="module_2" body2="module_3" />
+        <exclude body1="module_3" body2="module_4" />
+        <exclude body1="module_4" body2="module_5" />
+        <exclude body1="module_5" body2="module_6" />
+        <exclude body1="module_6" body2="module_7" />
+        <exclude body1="module_7" body2="module_8" />
+        <exclude body1="module_8" body2="module_9" />
+        <exclude body1="module_9" body2="module_10" />
+        <exclude body1="module_10" body2="module_11" />
+        <exclude body1="module_11" body2="module_12" />
+        <exclude body1="module_12" body2="module_13" />
+        <exclude body1="module_13" body2="module_14" />
+        <exclude body1="module_14" body2="module_15" />
+        <exclude body1="module_15" body2="module_16" />
+        <exclude body1="module_16" body2="module_17" />
+        <exclude body1="module_17" body2="module_18" />
+        <exclude body1="module_18" body2="module_19" />
+        <exclude body1="module_19" body2="module_20" />
+        <exclude body1="module_20" body2="module_21" />
+        <exclude body1="module_21" body2="module_22" />
+        <exclude body1="module_22" body2="module_23" />
+        <exclude body1="module_23" body2="module_24" />
+        <exclude body1="module_24" body2="end" />
+    </contact>
+    <actuator>
+        <position name="joint_1_pos" joint="joint_1" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_2_pos" joint="joint_2" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_3_pos" joint="joint_3" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_4_pos" joint="joint_4" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_5_pos" joint="joint_5" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_6_pos" joint="joint_6" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_7_pos" joint="joint_7" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_8_pos" joint="joint_8" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_9_pos" joint="joint_9" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_10_pos" joint="joint_10" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_11_pos" joint="joint_11" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_12_pos" joint="joint_12" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_13_pos" joint="joint_13" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_14_pos" joint="joint_14" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_15_pos" joint="joint_15" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_16_pos" joint="joint_16" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_17_pos" joint="joint_17" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_18_pos" joint="joint_18" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_19_pos" joint="joint_19" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_20_pos" joint="joint_20" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_21_pos" joint="joint_21" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_22_pos" joint="joint_22" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_23_pos" joint="joint_23" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_24_pos" joint="joint_24" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+        <position name="joint_25_pos" joint="joint_25" kp="300.0" kv="3.0" forcerange="-9 9" ctrlrange="-1.04719755 1.04719755" />
+    </actuator>
+    <keyframe>
+        <key name="circle" qpos="0.0662514793655 -0.265281814604 0.031 1 0 0 0 0.495496149447 0 0.492659550625 0 0.487677943896 0 0.481738917793 0 0.476213715365 0 0.472334869353 0 0.470943014411 0 0.472334870035 0 0.476213714727 0 0.481738918337 0 0.487677943534 0 0.492659550927 0 0.495496148729" ctrl="0.495496149447 0 0.492659550625 0 0.487677943896 0 0.481738917793 0 0.476213715365 0 0.472334869353 0 0.470943014411 0 0.472334870035 0 0.476213714727 0 0.481738918337 0 0.487677943534 0 0.492659550927 0 0.495496148729" />
+        <key name="helix_initial" qpos="0.18900201299 -0.00964651058791 0.0351488521294 0.814759786354 0.0304768099912 -0.0223149545903 0.578566934239 0.679890827098 -0.0182467711884 0.67891142086 -0.0546877433559 0.675976023881 -0.090971156354 0.671093093244 -0.126992475161 0.66427669701 -0.162647919868 0.655546473686 -0.197834764673 0.644927575651 -0.232451633844 0.632450596683 -0.266398793787 0.618151483821 -0.299578440387 0.602071433799 -0.33189498079 0.584256774352 -0.363255308807 0.564758830745 -0.393569073166 0.543633777902" ctrl="0.679890827098 -0.0182467711884 0.67891142086 -0.0546877433559 0.675976023881 -0.090971156354 0.671093093244 -0.126992475161 0.66427669701 -0.162647919868 0.655546473686 -0.197834764673 0.644927575651 -0.232451633844 0.632450596683 -0.266398793787 0.618151483821 -0.299578440387 0.602071433799 -0.33189498079 0.584256774352 -0.363255308807 0.564758830745 -0.393569073166 0.543633777902" />
+    </keyframe>
+</mujoco>

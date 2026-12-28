@@ -1,0 +1,121 @@
+{
+  "teacher": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+  "teacher_steps": 301056,
+  "student": "../../results/sensor_angle_student_A072_20261118/bc.pt",
+  "sample_hz": 20,
+  "clock_channels": [
+    "phase_sin",
+    "phase_cos",
+    "warmup_fraction"
+  ],
+  "episodes": [
+    {
+      "layout": "dense_863001",
+      "steps": 451,
+      "outcome": "failure",
+      "student_steps": 301
+    },
+    {
+      "layout": "dense_863004",
+      "steps": 216,
+      "outcome": "failure",
+      "student_steps": 186
+    },
+    {
+      "layout": "dense_863007",
+      "steps": 326,
+      "outcome": "failure",
+      "student_steps": 266
+    },
+    {
+      "layout": "dense_863010",
+      "steps": 584,
+      "outcome": "failure",
+      "student_steps": 344
+    },
+    {
+      "layout": "dense_863013",
+      "steps": 323,
+      "outcome": "failure",
+      "student_steps": 233
+    },
+    {
+      "layout": "dense_863016",
+      "steps": 323,
+      "outcome": "failure",
+      "student_steps": 233
+    },
+    {
+      "layout": "single_863000",
+      "steps": 342,
+      "outcome": "failure",
+      "student_steps": 342
+    },
+    {
+      "layout": "single_863003",
+      "steps": 199,
+      "outcome": "failure",
+      "student_steps": 139
+    },
+    {
+      "layout": "single_863006",
+      "steps": 327,
+      "outcome": "failure",
+      "student_steps": 237
+    },
+    {
+      "layout": "single_863009",
+      "steps": 962,
+      "outcome": "failure",
+      "student_steps": 722
+    },
+    {
+      "layout": "single_863012",
+      "steps": 202,
+      "outcome": "failure",
+      "student_steps": 142
+    },
+    {
+      "layout": "single_863015",
+      "steps": 218,
+      "outcome": "failure",
+      "student_steps": 188
+    },
+    {
+      "layout": "sparse_863002",
+      "steps": 329,
+      "outcome": "failure",
+      "student_steps": 269
+    },
+    {
+      "layout": "sparse_863005",
+      "steps": 208,
+      "outcome": "failure",
+      "student_steps": 148
+    },
+    {
+      "layout": "sparse_863008",
+      "steps": 450,
+      "outcome": "failure",
+      "student_steps": 330
+    },
+    {
+      "layout": "sparse_863011",
+      "steps": 201,
+      "outcome": "failure",
+      "student_steps": 141
+    },
+    {
+      "layout": "sparse_863014",
+      "steps": 327,
+      "outcome": "failure",
+      "student_steps": 267
+    },
+    {
+      "layout": "sparse_863017",
+      "steps": 210,
+      "outcome": "failure",
+      "student_steps": 180
+    }
+  ]
+}

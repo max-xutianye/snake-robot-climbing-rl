@@ -1,0 +1,16 @@
+{
+  "layout": "single_12",
+  "seed": 2026111851,
+  "policy": "student",
+  "outcome": "success",
+  "control_steps": 831,
+  "sim_duration_s": 41.550000000000004,
+  "control_interval_s": 0.05,
+  "initial_state_sha256": "14180cba9554afd6f4c13b7579bd9e60aeda1188be14c521fa47e627db718ec0",
+  "original_steps": 574,
+  "original_outcome": "success",
+  "terminal_height_gain_m": 0.650257458925544,
+  "terminal_lowest_surface_m": 0.5942130975337322,
+  "student_checkpoint": "results/sensor_angle_student_A072_20261118/student.pt",
+  "student_checkpoint_sha256": "116d7328428877d9c6b2f713554a6bca573f33cf0cd07fc19b5eb15a834cb028"
+}

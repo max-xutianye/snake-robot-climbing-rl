@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+**/work/
+**/outputs/
+g22_student_demo/
+g22_localized_runs/
+*.log
+
+# Student trajectories are distributed separately. Keep inference normalization.
+/25_Joints_Complex_Obstacle_Avoidance/snake_rl_project/results/sensor_angle_student_A072_20261118/data/
+/25_Joints_Complex_Obstacle_Avoidance/snake_rl_project/results/sensor_angle_student_A072_20261118/dagger/
+/25_Joints_Complex_Obstacle_Avoidance/snake_rl_project/results/sensor_angle_student_A072_20261118/dagger2/
+/student-demonstrations.zip
+/Final_Report_*.pdf
+
+# Upstream CAD meshes remain local until redistribution terms are established.
+*.STL
+*.stl

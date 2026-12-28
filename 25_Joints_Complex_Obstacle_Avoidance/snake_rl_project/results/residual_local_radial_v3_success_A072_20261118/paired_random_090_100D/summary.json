@@ -1,0 +1,92 @@
+{
+  "best": {
+    "single": {
+      "n": 20,
+      "successes": 20,
+      "failures": 0,
+      "timeouts": 0,
+      "success_rate": 1.0
+    },
+    "dense": {
+      "n": 10,
+      "successes": 9,
+      "failures": 0,
+      "timeouts": 1,
+      "success_rate": 0.9
+    },
+    "sparse": {
+      "n": 10,
+      "successes": 9,
+      "failures": 0,
+      "timeouts": 1,
+      "success_rate": 0.9
+    },
+    "all": {
+      "n": 40,
+      "successes": 38,
+      "failures": 0,
+      "timeouts": 2,
+      "success_rate": 0.95
+    }
+  },
+  "step_652288": {
+    "single": {
+      "n": 20,
+      "successes": 16,
+      "failures": 2,
+      "timeouts": 2,
+      "success_rate": 0.8
+    },
+    "dense": {
+      "n": 10,
+      "successes": 6,
+      "failures": 1,
+      "timeouts": 3,
+      "success_rate": 0.6
+    },
+    "sparse": {
+      "n": 10,
+      "successes": 6,
+      "failures": 2,
+      "timeouts": 2,
+      "success_rate": 0.6
+    },
+    "all": {
+      "n": 40,
+      "successes": 28,
+      "failures": 5,
+      "timeouts": 7,
+      "success_rate": 0.7
+    }
+  },
+  "final": {
+    "single": {
+      "n": 20,
+      "successes": 17,
+      "failures": 2,
+      "timeouts": 1,
+      "success_rate": 0.85
+    },
+    "dense": {
+      "n": 10,
+      "successes": 3,
+      "failures": 0,
+      "timeouts": 7,
+      "success_rate": 0.3
+    },
+    "sparse": {
+      "n": 10,
+      "successes": 10,
+      "failures": 0,
+      "timeouts": 0,
+      "success_rate": 1.0
+    },
+    "all": {
+      "n": 40,
+      "successes": 30,
+      "failures": 2,
+      "timeouts": 8,
+      "success_rate": 0.75
+    }
+  }
+}

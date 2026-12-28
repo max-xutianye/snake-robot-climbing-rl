@@ -1,0 +1,63 @@
+{
+  "rule": "Development layouts: success count first, then mean peak fraction of obstacles fully cleared, then lower native validation MAE. Selection precedes the paired 40-layout test.",
+  "selected": "phase",
+  "sha256": "116d7328428877d9c6b2f713554a6bca573f33cf0cd07fc19b5eb15a834cb028",
+  "candidates": [
+    {
+      "model": "bc",
+      "sha256": "134409c3afb18d38bb08abaf0d1cbcc247f091a56fd2725210911af54edf4673",
+      "successes": 0,
+      "n": 9,
+      "mean_peak_cleared_fraction": 0.0,
+      "validation_mae_rad": 0.0074436983852193385,
+      "groups": {
+        "single": 0,
+        "dense": 0,
+        "sparse": 0,
+        "all": 0
+      }
+    },
+    {
+      "model": "dagger",
+      "sha256": "567a89de79f3604abc517bd145998a9929d824838dc6b1a25b80e14c667461c3",
+      "successes": 6,
+      "n": 9,
+      "mean_peak_cleared_fraction": 0.6666666666666666,
+      "validation_mae_rad": 0.0076158246991232,
+      "groups": {
+        "single": 3,
+        "dense": 1,
+        "sparse": 2,
+        "all": 6
+      }
+    },
+    {
+      "model": "dagger2",
+      "sha256": "596505977b679bf8ee0157bdcff67cac2889f34cb5288148622e88fdaf4fbe26",
+      "successes": 7,
+      "n": 9,
+      "mean_peak_cleared_fraction": 0.8148148148148148,
+      "validation_mae_rad": 0.007268392430878836,
+      "groups": {
+        "single": 3,
+        "dense": 2,
+        "sparse": 2,
+        "all": 7
+      }
+    },
+    {
+      "model": "phase",
+      "sha256": "116d7328428877d9c6b2f713554a6bca573f33cf0cd07fc19b5eb15a834cb028",
+      "successes": 7,
+      "n": 9,
+      "mean_peak_cleared_fraction": 0.8518518518518519,
+      "validation_mae_rad": 0.006795169710752733,
+      "groups": {
+        "single": 3,
+        "dense": 2,
+        "sparse": 2,
+        "all": 7
+      }
+    }
+  ]
+}

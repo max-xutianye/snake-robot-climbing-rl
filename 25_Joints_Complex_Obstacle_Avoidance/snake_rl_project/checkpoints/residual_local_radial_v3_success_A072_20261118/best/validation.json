@@ -1,0 +1,1001 @@
+{
+  "curriculum_stage": 6,
+  "fixed": {
+    "height_gain_m": 0.717190348911837,
+    "max_drawdown_m": 0.053554975645294836,
+    "obstacle_stall_s": 10.040000000000058,
+    "residual_saturation_fraction": 0.13540045881661072,
+    "residual_active_fraction": 0.907828069844115,
+    "residual_mean_abs": 0.6081046281105722,
+    "residual_no_contact_mean_abs": 0.31434243529368777,
+    "residual_local_energy_fraction": 0.13545253662017084,
+    "steps": 1116.0,
+    "episodes": 5,
+    "successes": 4,
+    "success_rate": 0.8,
+    "failure_rate": 0.0,
+    "truncated_rate": 0.2
+  },
+  "scenarios": {
+    "smooth": {
+      "height_gain_m": 0.6507120859040987,
+      "max_drawdown_m": 0.024854035425155477,
+      "obstacle_stall_s": 0.0,
+      "residual_saturation_fraction": 0.051390134529147986,
+      "residual_active_fraction": 0.8954260089686099,
+      "residual_mean_abs": 0.5415661852856922,
+      "residual_no_contact_mean_abs": 0.0,
+      "residual_local_energy_fraction": 0.0,
+      "steps": 446.0,
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "truncated_rate": 0.0
+    },
+    "single": {
+      "height_gain_m": 0.6532475191705143,
+      "max_drawdown_m": 0.024824733938653767,
+      "obstacle_stall_s": 1.4500000000000006,
+      "residual_saturation_fraction": 0.0959409594095941,
+      "residual_active_fraction": 0.8964575645756456,
+      "residual_mean_abs": 0.5877378472432879,
+      "residual_no_contact_mean_abs": 0.5751692068030816,
+      "residual_local_energy_fraction": 0.10789704159234874,
+      "steps": 542.0,
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "truncated_rate": 0.0
+    },
+    "multiple": {
+      "height_gain_m": 0.7606640464948574,
+      "max_drawdown_m": 0.07269870295422164,
+      "obstacle_stall_s": 16.250000000000096,
+      "residual_saturation_fraction": 0.17655706671477048,
+      "residual_active_fraction": 0.915752258558773,
+      "residual_mean_abs": 0.6370730360079604,
+      "residual_no_contact_mean_abs": 0.3321809898884524,
+      "residual_local_energy_fraction": 0.18978854716950186,
+      "steps": 1530.6666666666667,
+      "episodes": 3,
+      "successes": 2,
+      "success_rate": 0.6666666666666666,
+      "failure_rate": 0.0,
+      "truncated_rate": 0.3333333333333333
+    }
+  },
+  "current_stage": {
+    "height_gain_m": 0.8896194267224813,
+    "max_drawdown_m": 0.026240034616015206,
+    "obstacle_stall_s": 2.1599999999999993,
+    "residual_saturation_fraction": 0.13326802673503102,
+    "residual_active_fraction": 0.9056698280797105,
+    "residual_mean_abs": 0.6013963279534424,
+    "residual_no_contact_mean_abs": 0.539110075997155,
+    "residual_local_energy_fraction": 0.13450692874286807,
+    "steps": 740.1,
+    "episodes": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "failure_rate": 0.0,
+    "truncated_rate": 0.0
+  },
+  "fixed_episodes": [
+    {
+      "scenario": "smooth",
+      "seed": 410000,
+      "steps": 446,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.6507120859040987,
+      "max_drawdown_m": 0.024854035425155477,
+      "obstacle_stall_s": 0.0,
+      "reward": 20.716525046798605,
+      "obstacles": [],
+      "residual_saturation_fraction": 0.051390134529147986,
+      "residual_active_fraction": 0.8954260089686099,
+      "residual_mean_abs": 0.5415661852856922,
+      "residual_no_contact_mean_abs": 0.0,
+      "residual_local_energy_fraction": 0.0
+    },
+    {
+      "scenario": "single",
+      "seed": 410000,
+      "steps": 542,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.6532475191705143,
+      "max_drawdown_m": 0.024824733938653767,
+      "obstacle_stall_s": 1.4500000000000006,
+      "reward": 19.85038125399865,
+      "obstacles": [
+        {
+          "center": [
+            0.14775573076859,
+            -0.00371243706277,
+            0.35
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": 0.0,
+          "z_m": 0.35
+        }
+      ],
+      "residual_saturation_fraction": 0.0959409594095941,
+      "residual_active_fraction": 0.8964575645756456,
+      "residual_mean_abs": 0.5877378472432879,
+      "residual_no_contact_mean_abs": 0.5751692068030816,
+      "residual_local_energy_fraction": 0.10789704159234874
+    },
+    {
+      "scenario": "multiple",
+      "seed": 410000,
+      "steps": 1451,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.9987842211099044,
+      "max_drawdown_m": 0.08044117134924333,
+      "obstacle_stall_s": 11.60000000000003,
+      "reward": 20.214704133690027,
+      "obstacles": [
+        {
+          "center": [
+            0.12645541250195186,
+            0.07333554747758876,
+            0.35957556092965515
+          ],
+          "normal": [
+            0.8579978782224125,
+            0.5136532302690584,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": 0.5394372448264924,
+          "z_m": 0.35957556092965515
+        },
+        {
+          "center": [
+            -0.037235256243729926,
+            0.14214924682955196,
+            0.6126845017525302
+          ],
+          "normal": [
+            -0.23327324674879948,
+            0.9724112259488131,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": 1.8062387717260568,
+          "z_m": 0.6126845017525302
+        },
+        {
+          "center": [
+            0.11824520941901219,
+            -0.09305607441064975,
+            0.8651193860696083
+          ],
+          "normal": [
+            0.8032631910028146,
+            -0.5956242489858651,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": -0.6380425662734912,
+          "z_m": 0.8651193860696083
+        }
+      ],
+      "residual_saturation_fraction": 0.11159200551343902,
+      "residual_active_fraction": 0.9025223983459684,
+      "residual_mean_abs": 0.6023397229914826,
+      "residual_no_contact_mean_abs": 0.5388146705925465,
+      "residual_local_energy_fraction": 0.19088911369005904
+    },
+    {
+      "scenario": "multiple",
+      "seed": 410001,
+      "steps": 1341,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.8971075355802896,
+      "max_drawdown_m": 0.06607529988248251,
+      "obstacle_stall_s": 12.100000000000037,
+      "reward": 18.0061220665591,
+      "obstacles": [
+        {
+          "center": [
+            -0.12196115593425935,
+            0.08666381556023452,
+            0.3347597985469512
+          ],
+          "normal": [
+            -0.7981125780189957,
+            0.6025083508200301,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": 2.494952405796271,
+          "z_m": 0.3347597985469512
+        },
+        {
+          "center": [
+            -0.1323747208472458,
+            -0.07831850626802041,
+            0.591328546922351
+          ],
+          "normal": [
+            -0.8675363441055721,
+            -0.4973737947016694,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": -2.621023713291565,
+          "z_m": 0.591328546922351
+        },
+        {
+          "center": [
+            -0.12784018929074262,
+            0.07829771392142053,
+            0.8030922427893123
+          ],
+          "normal": [
+            -0.8373061337288842,
+            0.5467343398946035,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": 2.563133603157846,
+          "z_m": 0.8030922427893123
+        }
+      ],
+      "residual_saturation_fraction": 0.19299030574198356,
+      "residual_active_fraction": 0.9190454884414616,
+      "residual_mean_abs": 0.6348839798451892,
+      "residual_no_contact_mean_abs": 0.4577282990728106,
+      "residual_local_energy_fraction": 0.16533169846724866
+    },
+    {
+      "scenario": "multiple",
+      "seed": 410002,
+      "steps": 1800,
+      "success": false,
+      "failure": false,
+      "truncated": true,
+      "height_gain_m": 0.3861003827943781,
+      "max_drawdown_m": 0.07157963763093908,
+      "obstacle_stall_s": 25.05000000000022,
+      "reward": -7.4608163350969114,
+      "obstacles": [
+        {
+          "center": [
+            -0.13356675099566384,
+            -0.07619971721092574,
+            0.31758296385997736
+          ],
+          "normal": [
+            -0.8754832117616923,
+            -0.4832485343210383,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": -2.6372311633205565,
+          "z_m": 0.31758296385997736
+        },
+        {
+          "center": [
+            0.06443180508556907,
+            -0.1380787316223681,
+            0.538673779312029
+          ],
+          "normal": [
+            0.44450716211319385,
+            -0.8957752970639874,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": -1.1101723213729229,
+          "z_m": 0.538673779312029
+        },
+        {
+          "center": [
+            0.005195262968386483,
+            -0.15352783467145437,
+            0.7575398041238792
+          ],
+          "normal": [
+            0.04959688133197655,
+            -0.9987693173912292,
+            0.0
+          ],
+          "height_m": 0.06,
+          "azimuth_rad": -1.5211790894354091,
+          "z_m": 0.7575398041238792
+        }
+      ],
+      "residual_saturation_fraction": 0.22508888888888892,
+      "residual_active_fraction": 0.925688888888889,
+      "residual_mean_abs": 0.6739954051872095,
+      "residual_no_contact_mean_abs": 0.0,
+      "residual_local_energy_fraction": 0.21314482935119783
+    }
+  ],
+  "current_stage_episodes": [
+    {
+      "scenario": "curriculum",
+      "seed": 420000,
+      "steps": 713,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.7828817593673448,
+      "max_drawdown_m": 0.02481993319202018,
+      "obstacle_stall_s": 2.849999999999998,
+      "reward": 20.983766475598088,
+      "obstacles": [
+        {
+          "center": [
+            -0.00504112590539921,
+            -0.1296813919395378,
+            0.322076374239652
+          ],
+          "normal": [
+            -0.022197275190390556,
+            -0.9997536101330777,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -1.5929954252262064,
+          "z_m": 0.322076374239652
+        },
+        {
+          "center": [
+            0.07668173062251203,
+            -0.10192998410533619,
+            0.5040607899410652
+          ],
+          "normal": [
+            0.6263968242374764,
+            -0.7795043416076681,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -0.8938741422099543,
+          "z_m": 0.5040607899410652
+        },
+        {
+          "center": [
+            0.08802937797890759,
+            0.08418903402473299,
+            0.6872204146090732
+          ],
+          "normal": [
+            0.716457517542203,
+            0.6976307229166904,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.7720852160008125,
+          "z_m": 0.6872204146090732
+        }
+      ],
+      "residual_saturation_fraction": 0.1606732117812062,
+      "residual_active_fraction": 0.9058064516129033,
+      "residual_mean_abs": 0.6219033672047196,
+      "residual_no_contact_mean_abs": 0.5194744654376098,
+      "residual_local_energy_fraction": 0.18003376070644417
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420001,
+      "steps": 703,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.9093818566858015,
+      "max_drawdown_m": 0.02481715771544965,
+      "obstacle_stall_s": 1.2500000000000004,
+      "reward": 24.150521729092,
+      "obstacles": [
+        {
+          "center": [
+            -0.007185955793440353,
+            -0.12961549395148358,
+            0.3172957761320225
+          ],
+          "normal": [
+            -0.03921973461928852,
+            -0.9992306102278856,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -1.6100261229316384,
+          "z_m": 0.3172957761320225
+        },
+        {
+          "center": [
+            0.11576340558876524,
+            -0.047873377763074126,
+            0.5622179027860553
+          ],
+          "normal": [
+            0.9365688477791686,
+            -0.35048365635162004,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -0.3580874668038305,
+          "z_m": 0.5622179027860553
+        },
+        {
+          "center": [
+            -0.12806142783801597,
+            -0.0104979068446019,
+            0.7761171694929663
+          ],
+          "normal": [
+            -0.9985488778302062,
+            -0.05385293477644365,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -3.0877136546212705,
+          "z_m": 0.7761171694929663
+        }
+      ],
+      "residual_saturation_fraction": 0.10839260312944526,
+      "residual_active_fraction": 0.8939971550497866,
+      "residual_mean_abs": 0.5735410764749833,
+      "residual_no_contact_mean_abs": 0.45812290150266854,
+      "residual_local_energy_fraction": 0.1318001978871073
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420002,
+      "steps": 752,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.9079245145706069,
+      "max_drawdown_m": 0.024814427045336873,
+      "obstacle_stall_s": 2.4499999999999993,
+      "reward": 23.150074039741916,
+      "obstacles": [
+        {
+          "center": [
+            0.08480142709164182,
+            0.08738666694838394,
+            0.34802557743791895
+          ],
+          "normal": [
+            0.6908388597067604,
+            0.7230087619932852,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.8081476817034092,
+          "z_m": 0.34802557743791895
+        },
+        {
+          "center": [
+            -0.12656614275590225,
+            -0.02420808936661607,
+            0.5770917453014284
+          ],
+          "normal": [
+            -0.9866815359086687,
+            -0.1626639071733815,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.9782027327155314,
+          "z_m": 0.5770917453014284
+        },
+        {
+          "center": [
+            -0.07695164186851684,
+            -0.10517577267549495,
+            0.8131858045378284
+          ],
+          "normal": [
+            -0.5929156558500543,
+            -0.80526456835496,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.205471104654441,
+          "z_m": 0.8131858045378284
+        }
+      ],
+      "residual_saturation_fraction": 0.16617021276595745,
+      "residual_active_fraction": 0.9148404255319149,
+      "residual_mean_abs": 0.6314342175313132,
+      "residual_no_contact_mean_abs": 0.5805439970023195,
+      "residual_local_energy_fraction": 0.15058829111660305
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420003,
+      "steps": 707,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.9133786936901863,
+      "max_drawdown_m": 0.024816116757082715,
+      "obstacle_stall_s": 1.4500000000000006,
+      "reward": 23.90119397893144,
+      "obstacles": [
+        {
+          "center": [
+            -0.05917721072896632,
+            -0.11611635235238894,
+            0.32888332085877675
+          ],
+          "normal": [
+            -0.45184874204409775,
+            -0.8920945657906265,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.0396329418921626,
+          "z_m": 0.32888332085877675
+        },
+        {
+          "center": [
+            -0.0748985090343062,
+            -0.10665592368850679,
+            0.5560917864862447
+          ],
+          "normal": [
+            -0.5766209508166366,
+            -0.8170117986169587,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.185383088317095,
+          "z_m": 0.5560917864862447
+        },
+        {
+          "center": [
+            -0.044924821675686955,
+            0.11483869301641282,
+            0.7970267559929087
+          ],
+          "normal": [
+            -0.33873454320854723,
+            0.9408819847554192,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 1.9163679294628775,
+          "z_m": 0.7970267559929087
+        }
+      ],
+      "residual_saturation_fraction": 0.13827439886845827,
+      "residual_active_fraction": 0.9065912305516266,
+      "residual_mean_abs": 0.5901054215566104,
+      "residual_no_contact_mean_abs": 0.5081996218684841,
+      "residual_local_energy_fraction": 0.09870369334030742
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420004,
+      "steps": 837,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.8890666038115382,
+      "max_drawdown_m": 0.03903787503868611,
+      "obstacle_stall_s": 3.399999999999996,
+      "reward": 22.790174716794326,
+      "obstacles": [
+        {
+          "center": [
+            0.12190625636226537,
+            0.017796793393342492,
+            0.3428664946443938
+          ],
+          "normal": [
+            0.9853216316958363,
+            0.17070817822311501,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.1715483524254262,
+          "z_m": 0.3428664946443938
+        },
+        {
+          "center": [
+            -0.09819866985518756,
+            -0.08537487029208049,
+            0.5549406361397619
+          ],
+          "normal": [
+            -0.7615428620934728,
+            -0.6481145494389722,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.4364866631497497,
+          "z_m": 0.5549406361397619
+        },
+        {
+          "center": [
+            0.12133011946808789,
+            0.020891840157774576,
+            0.7913431757226639
+          ],
+          "normal": [
+            0.9807491166626816,
+            0.19527204143289345,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.19653482377533793,
+          "z_m": 0.7913431757226639
+        }
+      ],
+      "residual_saturation_fraction": 0.10623655913978493,
+      "residual_active_fraction": 0.8983512544802869,
+      "residual_mean_abs": 0.5912018616994222,
+      "residual_no_contact_mean_abs": 0.5470442794618152,
+      "residual_local_energy_fraction": 0.16502618657826382
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420005,
+      "steps": 712,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.8711009572103005,
+      "max_drawdown_m": 0.024831291161320893,
+      "obstacle_stall_s": 1.800000000000001,
+      "reward": 22.81339470900407,
+      "obstacles": [
+        {
+          "center": [
+            -0.06702311800359685,
+            0.10436022715788364,
+            0.32827247228550893
+          ],
+          "normal": [
+            -0.5141178473983083,
+            0.8577195573067748,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 2.110775172596318,
+          "z_m": 0.32827247228550893
+        },
+        {
+          "center": [
+            0.11821584603956939,
+            0.03323834951752297,
+            0.518365268304417
+          ],
+          "normal": [
+            0.9560326608807888,
+            0.2932602109547061,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.29763520861114356,
+          "z_m": 0.518365268304417
+        },
+        {
+          "center": [
+            0.10405099743139043,
+            0.06394342953491794,
+            0.7756089336252825
+          ],
+          "normal": [
+            0.8436132274825431,
+            0.5369513222038725,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.5668191021285187,
+          "z_m": 0.7756089336252825
+        }
+      ],
+      "residual_saturation_fraction": 0.14707865168539325,
+      "residual_active_fraction": 0.9133146067415729,
+      "residual_mean_abs": 0.6222860707660739,
+      "residual_no_contact_mean_abs": 0.5588500623045296,
+      "residual_local_energy_fraction": 0.12005697453617145
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420006,
+      "steps": 707,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.9216751828255042,
+      "max_drawdown_m": 0.024808536946315324,
+      "obstacle_stall_s": 1.6000000000000008,
+      "reward": 24.494714647106633,
+      "obstacles": [
+        {
+          "center": [
+            0.04817216826327775,
+            -0.11918616927206617,
+            0.37392940135460595
+          ],
+          "normal": [
+            0.40013045630704563,
+            -0.9164581921372712,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -1.159137136804985,
+          "z_m": 0.37392940135460595
+        },
+        {
+          "center": [
+            -0.09024408685716427,
+            0.08646534344791894,
+            0.6019480843434087
+          ],
+          "normal": [
+            -0.6984112509980498,
+            0.7156966707197534,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 2.3439715483418677,
+          "z_m": 0.6019480843434087
+        },
+        {
+          "center": [
+            -0.06652811297299094,
+            0.10465539688166209,
+            0.7949958824247398
+          ],
+          "normal": [
+            -0.5101892360442932,
+            0.8600621741621594,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 2.1062011287203717,
+          "z_m": 0.7949958824247398
+        }
+      ],
+      "residual_saturation_fraction": 0.0891089108910891,
+      "residual_active_fraction": 0.8991230551626592,
+      "residual_mean_abs": 0.5596230139236639,
+      "residual_no_contact_mean_abs": 0.5031927820166637,
+      "residual_local_energy_fraction": 0.09063387244294366
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420007,
+      "steps": 833,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.9432947040568059,
+      "max_drawdown_m": 0.024827225330459793,
+      "obstacle_stall_s": 2.799999999999998,
+      "reward": 23.697334772806606,
+      "obstacles": [
+        {
+          "center": [
+            -0.12776475674322021,
+            0.007269694551698045,
+            0.37746968587366686
+          ],
+          "normal": [
+            -0.996194345331827,
+            0.08715977471800036,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 3.0543221436175463,
+          "z_m": 0.37746968587366686
+        },
+        {
+          "center": [
+            -0.10642647737683222,
+            -0.07457898421968967,
+            0.6015962613512995
+          ],
+          "normal": [
+            -0.8268429217890653,
+            -0.5624329139438069,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.544267374371911,
+          "z_m": 0.6015962613512995
+        },
+        {
+          "center": [
+            0.11674132544400256,
+            -0.04516636642704662,
+            0.8230817220594095
+          ],
+          "normal": [
+            0.9443301164715282,
+            -0.3289994393990208,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -0.33524383395494084,
+          "z_m": 0.8230817220594095
+        }
+      ],
+      "residual_saturation_fraction": 0.1292677070828331,
+      "residual_active_fraction": 0.9071788715486195,
+      "residual_mean_abs": 0.6021998013768878,
+      "residual_no_contact_mean_abs": 0.5945582988382387,
+      "residual_local_energy_fraction": 0.12938422545325465
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420008,
+      "steps": 696,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.8935295667676993,
+      "max_drawdown_m": 0.024811725103924875,
+      "obstacle_stall_s": 1.6000000000000008,
+      "reward": 23.473681646425533,
+      "obstacles": [
+        {
+          "center": [
+            0.10432888617299171,
+            0.06350484157263181,
+            0.3706943362920234
+          ],
+          "normal": [
+            0.8458186936857278,
+            0.5334704653603318,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.5626983655964617,
+          "z_m": 0.3706943362920234
+        },
+        {
+          "center": [
+            -0.0793260354010135,
+            -0.10338390401382158,
+            0.5606119011321355
+          ],
+          "normal": [
+            -0.6117600489651072,
+            -0.7910433885004095,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.229079980043328,
+          "z_m": 0.5606119011321355
+        },
+        {
+          "center": [
+            -0.12600258131916753,
+            -0.027374224594341006,
+            0.7604870520295806
+          ],
+          "normal": [
+            -0.9822088260933137,
+            -0.18779196453627783,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -2.9526790228400137,
+          "z_m": 0.7604870520295806
+        }
+      ],
+      "residual_saturation_fraction": 0.1524712643678161,
+      "residual_active_fraction": 0.9076436781609196,
+      "residual_mean_abs": 0.6123829025818014,
+      "residual_no_contact_mean_abs": 0.5388242271211412,
+      "residual_local_energy_fraction": 0.14295340361860326
+    },
+    {
+      "scenario": "curriculum",
+      "seed": 420009,
+      "steps": 741,
+      "success": true,
+      "failure": false,
+      "truncated": false,
+      "height_gain_m": 0.8639604282390254,
+      "max_drawdown_m": 0.024816057869555624,
+      "obstacle_stall_s": 2.3999999999999995,
+      "reward": 22.58500351076642,
+      "obstacles": [
+        {
+          "center": [
+            -0.004999154754646044,
+            -0.12968231681882067,
+            0.35641566213434517
+          ],
+          "normal": [
+            -0.02186417081933368,
+            -0.9997609504448466,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": -1.5926622399876063,
+          "z_m": 0.35641566213434517
+        },
+        {
+          "center": [
+            -0.09147179176615206,
+            0.08525075320327262,
+            0.5687968352912963
+          ],
+          "normal": [
+            -0.7081549407519211,
+            0.7060570656035128,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 2.3576779124799225,
+          "z_m": 0.5687968352912963
+        },
+        {
+          "center": [
+            0.11035390877911525,
+            0.052835333085221425,
+            0.7636328564955559
+          ],
+          "normal": [
+            0.893636333416867,
+            0.44879182657136046,
+            0.0
+          ],
+          "height_m": 0.036,
+          "azimuth_rad": 0.46541290496484944,
+          "z_m": 0.7636328564955559
+        }
+      ],
+      "residual_saturation_fraction": 0.13500674763832657,
+      "residual_active_fraction": 0.9098515519568152,
+      "residual_mean_abs": 0.609285546418948,
+      "residual_no_contact_mean_abs": 0.582290124418079,
+      "residual_local_energy_fraction": 0.13588868174898192
+    }
+  ],
+  "num_timesteps": 301056,
+  "policy_updates": 1176,
+  "reason": "periodic",
+  "selected_best": true,
+  "validation_reset_reason": null,
+  "promoted": true,
+  "training_state": {
+    "best_score": [
+      0.8,
+      0.6666666666666666,
+      -0.0,
+      0.717190348911837,
+      -0.053554975645294836,
+      -10.040000000000058,
+      -0.13540045881661072,
+      -0.6081046281105722
+    ],
+    "best_success_guard": {
+      "smooth": 1.0,
+      "single": 1.0
+    },
+    "best_checkpoint": "checkpoints/residual_local_radial_v3_success_A072_20261118/best",
+    "curriculum_stage": 7,
+    "promotion_streak": 0,
+    "last_promotion_step": 301056,
+    "last_promotion_evaluation_step": 301056,
+    "curriculum_start_timesteps": 0
+  }
+}

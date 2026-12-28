@@ -1,0 +1,94 @@
+{
+  "ppo_torque.pt": {
+    "sha256": "4c0af7d23f9ce7155698a9595f0bd6514b77f23dd4ff3c5684368f36a9f5468f",
+    "steps": 200000,
+    "task": {
+      "max_episode_steps": 1000,
+      "target_height_gain": 0.6,
+      "boundary1_low": 0.28,
+      "boundary1_high": 0.32,
+      "boundary2_low": 0.58,
+      "boundary2_high": 0.62,
+      "column_top": 0.9,
+      "friction_min": 0.2,
+      "friction_max": 0.9,
+      "A_bounds": [
+        0.64,
+        0.76
+      ],
+      "phi_bounds": [
+        0.035,
+        0.075
+      ],
+      "torque_l2_weight": 0.4,
+      "torque_ramp_start": 100000,
+      "torque_ramp_steps": 50000,
+      "torque_ramp_initial": 0
+    },
+    "original_run": "torque_stage2_20261111_173714/torque_high_seed42/final.pt"
+  },
+  "dqn_torque.pt": {
+    "sha256": "8236bbf6c2951a6951c4b237fb0ba6153ca6128193d722f883ced7955b101abd",
+    "steps": 100000,
+    "task": {
+      "max_episode_steps": 1000,
+      "target_height_gain": 0.6,
+      "boundary1_low": 0.28,
+      "boundary1_high": 0.32,
+      "boundary2_low": 0.58,
+      "boundary2_high": 0.62,
+      "column_top": 0.9,
+      "friction_min": 0.2,
+      "friction_max": 0.9,
+      "A_bounds": [
+        0.64,
+        0.76
+      ],
+      "phi_bounds": [
+        0.035,
+        0.075
+      ],
+      "torque_l2_weight": 0.4,
+      "torque_ramp_start": 0,
+      "torque_ramp_steps": 0,
+      "torque_ramp_initial": 0,
+      "scene": "friction",
+      "success_bonus": 5
+    },
+    "original_run": "dqn_teacher_pair_20261115_restart/torque_high/final.pt"
+  },
+  "dqn_bc_ppo.pt": {
+    "sha256": "6072c5430e0cd48413f52cf2ba6b4a6b98c6a48fb8dbfb335414aaf2c57fda76",
+    "steps": 100000,
+    "task": {
+      "max_episode_steps": 2400,
+      "target_height_gain": 1.15,
+      "boundary1_low": 0.8,
+      "boundary1_high": 0.8,
+      "boundary2_low": 1.1,
+      "boundary2_high": 1.1,
+      "column_top": 3,
+      "friction_min": 0.8,
+      "friction_max": 0.8,
+      "A_bounds": [
+        0.64,
+        0.76
+      ],
+      "phi_bounds": [
+        0.035,
+        0.075
+      ],
+      "torque_l2_weight": 0.1,
+      "torque_ramp_start": 0,
+      "torque_ramp_steps": 0,
+      "torque_ramp_initial": 0.1,
+      "scene": "transition_randomized",
+      "success_bonus": 5,
+      "transition_delta_min": 0.005,
+      "transition_delta_max": 0.015,
+      "transition_mu_min": 0.6,
+      "transition_mu_max": 1
+    },
+    "original_run": "bc_randomization_20261116/seed43/final.pt"
+  }
+}

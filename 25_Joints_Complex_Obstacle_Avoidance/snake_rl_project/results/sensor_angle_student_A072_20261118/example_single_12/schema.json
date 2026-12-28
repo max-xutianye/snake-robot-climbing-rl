@@ -1,0 +1,257 @@
+{
+  "npz_keys": {
+    "input_sensors": {
+      "shape": [
+        574,
+        26,
+        25
+      ],
+      "dtype": "float32"
+    },
+    "label_target_rad": {
+      "shape": [
+        574,
+        25
+      ],
+      "dtype": "float64"
+    },
+    "expert_residual": {
+      "shape": [
+        574,
+        25
+      ],
+      "dtype": "float32"
+    },
+    "next_servo_rad": {
+      "shape": [
+        574,
+        25
+      ],
+      "dtype": "float64"
+    },
+    "time_s": {
+      "shape": [
+        574
+      ],
+      "dtype": "float64"
+    },
+    "feature_names": {
+      "shape": [
+        25
+      ],
+      "dtype": "<U18"
+    },
+    "feature_units": {
+      "shape": [
+        25
+      ],
+      "dtype": "<U5"
+    },
+    "link_names": {
+      "shape": [
+        26
+      ],
+      "dtype": "<U9"
+    },
+    "joint_names": {
+      "shape": [
+        25
+      ],
+      "dtype": "<U8"
+    }
+  },
+  "student_input": "input_sensors[step, link, feature], raw SI measurements before teacher query",
+  "training_label": "label_target_rad[step, joint], warmup-blended, clipped, absolute teacher target at interval midpoint before servo filtering; radians",
+  "time_s": "Time since episode reset at the start of the control interval, for indexing only",
+  "control_interval_s": 0.05,
+  "expert_residual": "Teacher-only diagnostic for the coming interval, normalized [-1,1]",
+  "next_servo_rad": "Post-interval filtered MuJoCo actuator control, radians. Diagnostic only",
+  "link_order": [
+    "head",
+    "module_1",
+    "module_2",
+    "module_3",
+    "module_4",
+    "module_5",
+    "module_6",
+    "module_7",
+    "module_8",
+    "module_9",
+    "module_10",
+    "module_11",
+    "module_12",
+    "module_13",
+    "module_14",
+    "module_15",
+    "module_16",
+    "module_17",
+    "module_18",
+    "module_19",
+    "module_20",
+    "module_21",
+    "module_22",
+    "module_23",
+    "module_24",
+    "end"
+  ],
+  "joint_order": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6",
+    "joint_7",
+    "joint_8",
+    "joint_9",
+    "joint_10",
+    "joint_11",
+    "joint_12",
+    "joint_13",
+    "joint_14",
+    "joint_15",
+    "joint_16",
+    "joint_17",
+    "joint_18",
+    "joint_19",
+    "joint_20",
+    "joint_21",
+    "joint_22",
+    "joint_23",
+    "joint_24",
+    "joint_25"
+  ],
+  "features": [
+    {
+      "index": 0,
+      "name": "taxel_0",
+      "unit": "N"
+    },
+    {
+      "index": 1,
+      "name": "taxel_1",
+      "unit": "N"
+    },
+    {
+      "index": 2,
+      "name": "taxel_2",
+      "unit": "N"
+    },
+    {
+      "index": 3,
+      "name": "taxel_3",
+      "unit": "N"
+    },
+    {
+      "index": 4,
+      "name": "taxel_4",
+      "unit": "N"
+    },
+    {
+      "index": 5,
+      "name": "taxel_5",
+      "unit": "N"
+    },
+    {
+      "index": 6,
+      "name": "taxel_6",
+      "unit": "N"
+    },
+    {
+      "index": 7,
+      "name": "taxel_7",
+      "unit": "N"
+    },
+    {
+      "index": 8,
+      "name": "contact_force_x",
+      "unit": "N"
+    },
+    {
+      "index": 9,
+      "name": "contact_force_y",
+      "unit": "N"
+    },
+    {
+      "index": 10,
+      "name": "contact_force_z",
+      "unit": "N"
+    },
+    {
+      "index": 11,
+      "name": "normal_load",
+      "unit": "N"
+    },
+    {
+      "index": 12,
+      "name": "tangential_load",
+      "unit": "N"
+    },
+    {
+      "index": 13,
+      "name": "accel_x",
+      "unit": "m/s^2"
+    },
+    {
+      "index": 14,
+      "name": "accel_y",
+      "unit": "m/s^2"
+    },
+    {
+      "index": 15,
+      "name": "accel_z",
+      "unit": "m/s^2"
+    },
+    {
+      "index": 16,
+      "name": "gyro_x",
+      "unit": "rad/s"
+    },
+    {
+      "index": 17,
+      "name": "gyro_y",
+      "unit": "rad/s"
+    },
+    {
+      "index": 18,
+      "name": "gyro_z",
+      "unit": "rad/s"
+    },
+    {
+      "index": 19,
+      "name": "joint_angle",
+      "unit": "rad"
+    },
+    {
+      "index": 20,
+      "name": "joint_velocity",
+      "unit": "rad/s"
+    },
+    {
+      "index": 21,
+      "name": "joint_torque",
+      "unit": "N*m"
+    },
+    {
+      "index": 22,
+      "name": "last_servo_target",
+      "unit": "rad"
+    },
+    {
+      "index": 23,
+      "name": "tracking_error",
+      "unit": "rad"
+    },
+    {
+      "index": 24,
+      "name": "has_outgoing_joint",
+      "unit": "1"
+    }
+  ],
+  "tactile": "Eight 45-degree sectors by atan2(z,y) in each link's yz plane, starting at -pi; each sums normal contact force in N. Partner identity is never used.",
+  "loads": "XYZ net contact force in link axes. Normal load and tangential load sum contact normal magnitude and tangential magnitude, respectively.",
+  "imu": "26 local, body-aligned accelerometers and gyros, at their link COM. Read on the control boundary, last solved physics substep. Accelerometers report specific force.",
+  "joint_rows": "Row j owns outgoing joint j. Tail has no outgoing joint; its joint block is zero-filled.",
+  "command_memory": "last_servo_target at t is the servo control retained on entry to the interval; tracking_error = last_servo_target - joint_angle. Frame 0 reads the reset keyframe control.",
+  "use": "This replay is an export example from the paired evaluation suite; keep it separate from fitting and model selection."
+}
