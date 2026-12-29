@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Snake robot climbing: three complementary research directions</title>
+<desc id="desc">Separate control experiments study actuator loading, stable local obstacle traversal, and complex obstacle traversal in MuJoCo.</desc>
+<rect width="1200" height="440" rx="24" fill="#101e30"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="54" font-size="14" letter-spacing="3" fill="#9db6cc">NUS · ME5418 · GROUP 22</text>
+<text x="48" y="104" font-size="34" font-weight="700" fill="#f4f8fc">Climb. Adapt. Manage joint load.</text>
+<text x="48" y="140" font-size="18" fill="#b6c9d9">Three complementary approaches to snake-robot climbing in simulation</text>
+<rect x="48" y="180" width="352" height="196" rx="16" fill="#1a3042"/>
+<rect x="424" y="180" width="352" height="196" rx="16" fill="#1a3042"/>
+<rect x="800" y="180" width="352" height="196" rx="16" fill="#1a3042"/>
+<g fill="#54d3bf"><text x="72" y="218" font-size="14" font-weight="700">01 / ACTUATOR LOAD</text><rect x="72" y="236" width="42" height="3"/></g>
+<text x="72" y="277" font-size="25" fill="#ffffff" font-weight="700">Load-aware climbing</text>
+<text x="72" y="313" font-size="17" fill="#c6d7e5">Torque-aware DQN / PPO</text>
+<text x="72" y="343" font-size="17" fill="#c6d7e5">DQN → BC → randomized PPO</text>
+<g fill="#eeb971"><text x="448" y="218" font-size="14" font-weight="700">02 / LOCAL OBSTACLES</text><rect x="448" y="236" width="42" height="3"/></g>
+<text x="448" y="277" font-size="25" fill="#ffffff" font-weight="700">Stability in traversal</text>
+<text x="448" y="313" font-size="17" fill="#c6d7e5">Nine-joint residual SAC</text>
+<text x="448" y="343" font-size="17" fill="#c6d7e5">Support recovery + gain scheduling</text>
+<g fill="#a9baff"><text x="824" y="218" font-size="14" font-weight="700">03 / COMPLEX OBSTACLES</text><rect x="824" y="236" width="42" height="3"/></g>
+<text x="824" y="277" font-size="25" fill="#ffffff" font-weight="700">Whole-body traversal</text>
+<text x="824" y="313" font-size="17" fill="#c6d7e5">A2C Teacher → BC / DAgger Student</text>
+<text x="824" y="343" font-size="17" fill="#c6d7e5">25-joint coordinated control</text>
+<text x="48" y="413" font-size="14" fill="#9db6cc">MuJoCo simulation · Separate experiments, not a single sequential pipeline</text>
+</g></svg>

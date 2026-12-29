@@ -34,10 +34,10 @@ PRASANTH's GrabCAD *Snake Robot* model:
 https://grabcad.com/library/snake-robot-5. The geometry is used for non-commercial
 academic research and demonstration. This attribution is not a claim of explicit
 permission from the designer or an additional license grant.
-The maintainer has clarified that the report provides a download reference, but
-no separate permission record. Meshes are therefore excluded from Git for now;
-see [asset setup](docs/ASSETS.md). Group consent to publish the project should not
-be confused with authorization from the upstream geometry provider.
+The team assembled and configured the simulation model. The current `main`
+branch includes the project's STL meshes following the maintainer's confirmation
+to publish them; see [geometry and attribution](docs/ASSETS.md). This records the
+publication decision, not separate permission from the upstream designer.
 
 The rolling-helix method follows Zhen, Gong and Choset, *Modeling Rolling Gaits of
 A Snake Robot*, ICRA (2015), https://doi.org/10.1109/ICRA.2015.7139719.

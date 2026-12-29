@@ -1,15 +1,26 @@
+<div align="center">
+
 # Snake Robot Climbing with Reinforcement Learning
 
-**Load-aware climbing · Stable obstacle traversal · Complex obstacle traversal**
+**Three control strategies. Two climbing challenges. One shared simulation platform.**
 
-Three complementary controllers for a simulated snake robot climbing columns in
-MuJoCo. The project studies two practical challenges: limiting actuator load while
-maintaining upward progress, and negotiating changes in column geometry and
-obstacles. Developed by ME5418 Group 22 at the National University of Singapore.
+MuJoCo · PyTorch · DQN / PPO / SAC / A2C · Behavioural Cloning
 
-[Demo video](Group_Demo_Video.mp4) · [Quick start](#quick-start) ·
-[Methods](#three-control-modules) · [Results](#selected-results) ·
-[Team](#team) · [Training data](https://github.com/max-xutianye/snake-robot-climbing-rl/releases/tag/v1.0.0) · [Sources](ATTRIBUTION.md)
+[Watch the demo](Group_Demo_Video.mp4) · [Run a model](#quick-start) · [Results](#selected-results) · [Team](#team)
+
+</div>
+
+![Project overview: load reduction, stable local traversal and complex obstacle traversal](docs/images/project-overview.svg)
+
+A snake robot must maintain contact to climb, manage actuator load, and negotiate
+changes in the surface. Our NUS ME5418 Group 22 project explores these challenges
+through three complementary controllers.
+
+**Included on current main:** trained policies, robot meshes and validation scripts.
+[Student training data](docs/DATA.md) is available separately.
+All reported experiments are simulations, not hardware validation.
+
+---
 
 ## Demonstration
 
@@ -31,13 +42,15 @@ not be compared as a common benchmark.
 
 ## Quick start
 
-**Required robot geometry:** STL meshes are not included in this repository.
-Before running any demo, follow [robot asset setup](docs/ASSETS.md) to supply
-the required files. Installing the environment alone is not sufficient.
+**Use the latest `main` branch.** It includes the robot meshes and saved policies.
+The older `v1.0.0` source archive predates the mesh addition; its separate Student
+training-data asset remains usable. See [geometry and attribution](docs/ASSETS.md).
 
-Start at the repository root. Install Conda or Miniconda first:
+Install Conda or Miniconda, then clone the repository and create the environment:
 
 ```bash
+git clone https://github.com/max-xutianye/snake-robot-climbing-rl.git
+cd snake-robot-climbing-rl
 conda env create -f environment.yml
 conda activate g22-combined
 ```
@@ -47,6 +60,9 @@ The configuration pins Python 3.11.15, CPU PyTorch 2.14.1 on Linux x86_64, NumPy
 2.4.6, MuJoCo 3.5.0, Gymnasium 1.2.3 and Stable-Baselines3 2.7.0.
 See [environment.yml](environment.yml) for the full list.
 
+<details>
+<summary>Validation status and platform requirements</summary>
+
 The maintainer has verified all three modules in the recreated `g22-combined`
 environment on Linux. The complex-obstacle Teacher and Student reproduced 1,339
 and 1,242 control intervals on `dense_01`. The shared terminal output also showed
@@ -55,6 +71,9 @@ confirmed successful validation of all three torque-aware policies. These are
 functional checks, not a rerun of the full benchmarks. Windows and macOS are not
 claimed as tested. Installation needs internet access; numerical demos need no display.
 Viewers require a desktop and working OpenGL. Only load trusted checkpoints.
+A clean-download validation of the public repository is still pending.
+
+</details>
 
 Each block below starts at the repository root and returns there afterwards.
 
@@ -96,11 +115,8 @@ Use a new output directory when repeating the export. From the same
 `python training_variants/sensor_angle_student/export_episode.py --view --student`
 for the interactive Student, or omit `--student` for the Teacher.
 
-Trained policy checkpoints are included. The local tested copy contains the robot
-meshes, but they are excluded from Git pending clarification of redistribution
-terms. A fresh checkout must first supply the meshes as described in
-[robot asset setup](docs/ASSETS.md). The separate Student dataset is needed for
-offline retraining, not inference.
+Trained policies and robot meshes are included on current `main`. The separate
+Student dataset is needed for offline retraining, not inference.
 
 ## Selected results
 
@@ -168,6 +184,6 @@ A2C, BC and DAgger are established methods, not new algorithms claimed here.
 AI assistance was used in development, debugging, experiment tooling,
 documentation, figures, video preparation and packaging.
 
-No project-wide open-source license is granted. Third-party robot meshes are not
-distributed in this repository; see [asset setup](docs/ASSETS.md) for the current
-requirements and limitations.
+No project-wide open-source license is granted. Robot CAD provenance, the team's
+simulation assembly, and third-party asset notices are documented in
+[geometry and attribution](docs/ASSETS.md).
