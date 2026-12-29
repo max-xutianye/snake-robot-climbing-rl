@@ -5,10 +5,9 @@ complex-obstacle Student requires `student-demonstrations.zip`.
 
 ## Availability
 
-This is a local publication draft. The archive is prepared alongside the repository
-in `snake-robot-climbing-rl-release-assets/`; it has not been uploaded. Before public
-release, publish it as a GitHub Release asset and add the verified download link
-here. No release URL is live yet.
+The archive is available with [release v1.0.0](https://github.com/max-xutianye/snake-robot-climbing-rl/releases/tag/v1.0.0).
+Download `student-demonstrations.zip` from the release's Assets section.
+It contains the 77 trajectories listed below; it does not include robot meshes.
 
 Archive SHA-256:
 

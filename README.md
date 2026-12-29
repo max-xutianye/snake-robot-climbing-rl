@@ -9,7 +9,7 @@ obstacles. Developed by ME5418 Group 22 at the National University of Singapore.
 
 [Demo video](Group_Demo_Video.mp4) · [Quick start](#quick-start) ·
 [Methods](#three-control-modules) · [Results](#selected-results) ·
-[Team](#team) · [Sources](ATTRIBUTION.md)
+[Team](#team) · [Training data](https://github.com/max-xutianye/snake-robot-climbing-rl/releases/tag/v1.0.0) · [Sources](ATTRIBUTION.md)
 
 ## Demonstration
 
@@ -164,6 +164,6 @@ A2C, BC and DAgger are established methods, not new algorithms claimed here.
 AI assistance was used in development, debugging, experiment tooling,
 documentation, figures, video preparation and packaging.
 
-**Local publication draft:** a project-wide code license and exact third-party
-asset redistribution terms must be recorded before release. This draft does not
-assert a blanket MIT or other open-source license.
+No project-wide open-source license is granted. Third-party robot meshes are not
+distributed in this repository; see [asset setup](docs/ASSETS.md) for the current
+requirements and limitations.
