@@ -30,8 +30,10 @@ These document sources, not a measured originality percentage.
 ## Geometry and trained policies
 
 The shared upstream robot geometry is credited in project materials to HARI
-PRASANTH's GrabCAD *Snake Robot* model. Provider profile:
-https://grabcad.com/hari.prasanth-10. This is an attribution pointer, not a license.
+PRASANTH's GrabCAD *Snake Robot* model:
+https://grabcad.com/library/snake-robot-5. The geometry is used for non-commercial
+academic research and demonstration. This attribution is not a claim of explicit
+permission from the designer or an additional license grant.
 The maintainer has clarified that the report provides a download reference, but
 no separate permission record. Meshes are therefore excluded from Git for now;
 see [asset setup](docs/ASSETS.md). Group consent to publish the project should not
@@ -42,8 +44,9 @@ A Snake Robot*, ICRA (2015), https://doi.org/10.1109/ICRA.2015.7139719.
 
 Robot geometry and trained policies are distinct artifacts. The supplied policy
 checkpoints contain weights and related state, not upstream CAD geometry. Their
-bytes are retained without edits. Checkpoints may retain historical metadata;
-binary provenance needs review before release, beyond a text-file privacy scan.
+bytes are retained without edits. Checkpoints may retain historical metadata.
+The text-file privacy scan does not constitute a complete binary provenance audit.
+Only load checkpoints from sources you trust.
 
 ## AI assistance
 
@@ -54,7 +57,6 @@ does not replace attribution for reused code or assets.
 
 ## License status
 
-No project-wide open-source license has been selected for this local draft.
+No project-wide open-source license has been selected for this repository.
 Public visibility is not a blanket license to reuse, modify or redistribute code.
-Select a license with all contributors before release and retain separate terms
-for third-party assets and dependencies.
+Third-party assets and dependencies remain subject to their applicable terms.

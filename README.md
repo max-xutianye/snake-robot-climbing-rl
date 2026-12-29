@@ -31,6 +31,10 @@ not be compared as a common benchmark.
 
 ## Quick start
 
+**Required robot geometry:** STL meshes are not included in this repository.
+Before running any demo, follow [robot asset setup](docs/ASSETS.md) to supply
+the required files. Installing the environment alone is not sufficient.
+
 Start at the repository root. Install Conda or Miniconda first:
 
 ```bash
