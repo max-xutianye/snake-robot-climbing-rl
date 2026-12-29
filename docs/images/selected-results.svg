@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Selected results from three separate MuJoCo experiments</title>
+  <desc id="desc">Three simulation comparisons. High-load fraction fell from 26.37% to 18.54%. In the 80 mm replay, F1 took 48.05 s and C1 took 44.70 s. Teacher and Student cleared 38 and 34 of 40 layouts, respectively.</desc>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <g transform="translate(1,1)">
+      <rect width="390" height="218" rx="13" fill="#ffffff" stroke="#cddbe2" stroke-width="2"/>
+      <text x="20" y="34" font-size="16" text-anchor="start" fill="#476477" font-weight="700">01 / ACTUATOR LOAD</text>
+      <path d="M350 35l15-15m-12 0h12v12" fill="none" stroke="#007b71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="20" y="72" font-size="27" text-anchor="start" fill="#102b40" font-weight="700">High-load fraction</text>
+      <text x="20" y="101" font-size="18" text-anchor="start" fill="#506679" font-weight="400">24 cases · ≥ 7.2 N·m</text>
+      <text x="20" y="148" font-size="19" text-anchor="start" fill="#102b40" font-weight="400">Fixed helix</text>
+      <rect x="118" y="135" width="165" height="13" rx="3" fill="#e8eef2"/>
+      <rect x="118" y="135" width="145.04" height="13" rx="3" fill="#395eaa"/>
+      <text x="371" y="148" font-size="20" text-anchor="end" fill="#395eaa" font-weight="700">26.37%</text>
+      <text x="20" y="188" font-size="19" text-anchor="start" fill="#102b40" font-weight="400">Learned</text>
+      <rect x="118" y="175" width="165" height="13" rx="3" fill="#e8eef2"/>
+      <rect x="118" y="175" width="101.94" height="13" rx="3" fill="#007b71"/>
+      <text x="371" y="188" font-size="20" text-anchor="end" fill="#007b71" font-weight="700">18.54%</text>
+    </g>
+    <g transform="translate(405,1)">
+      <rect width="390" height="218" rx="13" fill="#ffffff" stroke="#cddbe2" stroke-width="2"/>
+      <text x="20" y="34" font-size="16" text-anchor="start" fill="#476477" font-weight="700">02 / LOCAL OBSTACLE</text>
+      <path d="M350 35l15-15m-12 0h12v12" fill="none" stroke="#007b71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="20" y="72" font-size="27" text-anchor="start" fill="#102b40" font-weight="700">Completion time</text>
+      <text x="20" y="101" font-size="18" text-anchor="start" fill="#506679" font-weight="400">80 mm replay · video80</text>
+      <text x="20" y="148" font-size="19" text-anchor="start" fill="#102b40" font-weight="400">F1</text>
+      <rect x="118" y="135" width="165" height="13" rx="3" fill="#e8eef2"/>
+      <rect x="118" y="135" width="158.56" height="13" rx="3" fill="#395eaa"/>
+      <text x="371" y="148" font-size="20" text-anchor="end" fill="#395eaa" font-weight="700">48.05 s</text>
+      <text x="20" y="188" font-size="19" text-anchor="start" fill="#102b40" font-weight="400">C1</text>
+      <rect x="118" y="175" width="165" height="13" rx="3" fill="#e8eef2"/>
+      <rect x="118" y="175" width="147.51" height="13" rx="3" fill="#007b71"/>
+      <text x="371" y="188" font-size="20" text-anchor="end" fill="#007b71" font-weight="700">44.70 s</text>
+    </g>
+    <g transform="translate(809,1)">
+      <rect width="390" height="218" rx="13" fill="#ffffff" stroke="#cddbe2" stroke-width="2"/>
+      <text x="20" y="34" font-size="16" text-anchor="start" fill="#476477" font-weight="700">03 / COMPLEX OBSTACLES</text>
+      <path d="M350 35l15-15m-12 0h12v12" fill="none" stroke="#007b71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="20" y="72" font-size="27" text-anchor="start" fill="#102b40" font-weight="700">Layouts cleared</text>
+      <text x="20" y="101" font-size="18" text-anchor="start" fill="#506679" font-weight="400">40 paired test layouts</text>
+      <text x="20" y="148" font-size="19" text-anchor="start" fill="#102b40" font-weight="400">Teacher</text>
+      <rect x="118" y="135" width="165" height="13" rx="3" fill="#e8eef2"/>
+      <rect x="118" y="135" width="156.75" height="13" rx="3" fill="#395eaa"/>
+      <text x="371" y="148" font-size="20" text-anchor="end" fill="#395eaa" font-weight="700">38/40</text>
+      <text x="20" y="188" font-size="19" text-anchor="start" fill="#102b40" font-weight="400">Student</text>
+      <rect x="118" y="175" width="165" height="13" rx="3" fill="#e8eef2"/>
+      <rect x="118" y="175" width="140.25" height="13" rx="3" fill="#007b71"/>
+      <text x="371" y="188" font-size="20" text-anchor="end" fill="#007b71" font-weight="700">34/40</text>
+    </g>
+  </g>
+</svg>
