@@ -120,10 +120,19 @@ Student dataset is needed for offline retraining, not inference.
 
 ## Selected results
 
-| Experiment | Observed result | Scope |
-| --- | --- | --- |
-| Final torque-aware policy vs. fixed rolling helix with 16 cm design pitch | High-load fraction **26.37% → 18.54%** (29.7% relative reduction) | Selected seed-43 policy; 24 shared variable-column scenarios; both methods succeeded in 24/24 cases |
-| Complex-obstacle Teacher and Student | Teacher **38/40**; Student **34/40** successful layouts | Same 40 layouts; obstacle protrusion 0.9–1.0 robot body diameters |
+[![Three simulation comparisons. High-load fraction fell from 26.37% to 18.54%. In the 80 mm replay, F1 took 48.05 s and C1 took 44.70 s. Teacher and Student cleared 38 and 34 of 40 layouts, respectively.](docs/images/selected-results.svg)](https://max-xutianye.github.io/snake-robot-climbing-rl/)
+
+**[Explore Interactive Results ↗](https://max-xutianye.github.io/snake-robot-climbing-rl/)** · [Download the offline HTML](docs/index.html?raw=1)
+
+- **Actuator load.** The selected seed-43 policy reduced the high-load fraction
+  by **29.7%** relative to a fixed rolling helix with a 16 cm design pitch.
+  Both completed all 24 shared variable-column scenarios.
+- **Local obstacle.** F1 and C1 both cleared the 80 mm obstacle and recovered
+  support in the [video80 replay](Localized_Simple_Obstacle_Avoidance/demo/scenarios.json).
+  The times describe one paired demonstration, not an independent benchmark.
+- **Complex obstacles.** The Teacher and Student faced the same 40 layouts
+  with protrusions of 0.9–1.0 body diameters. The largest gap was on closely
+  spaced obstacles, where the Teacher cleared 9/10 and the Student 5/10.
 
 For the first comparison, high load means torque magnitude ≥ 7.2 Nm (80% of the
 9 Nm limit). The limit is unchanged. Reduced load is not a direct measurement of
